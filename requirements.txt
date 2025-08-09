@@ -1,0 +1,7 @@
+python-pptx
+Pillow
+langchain
+langchain-google-genai
+python-dotenv
+numpy
+requests
